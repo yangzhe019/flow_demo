@@ -25,8 +25,8 @@ export const flowNodes: FlowNode[] = [
     },
     {
         id: 'review-event',
-        name: '寻源事件',
-        nameEn: 'Review Event',
+        name: '寻源',
+        nameEn: 'Source Request',
         icon: '🔍',
         status: NodeStatus.IN_PROGRESS,
         order: 2,

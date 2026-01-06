@@ -46,8 +46,8 @@
     <!-- Sourcing Event Details -->
     <section v-else-if="nodeId === 'review-event'" class="detail-section">
       <div class="section-header">
-        <h2 class="section-title">寻源事件详情</h2>
-        <p class="section-subtitle">Sourcing Event Details</p>
+        <h2 class="section-title">寻源详情</h2>
+        <p class="section-subtitle">Source Request Details</p>
       </div>
 
       <div class="detail-card">

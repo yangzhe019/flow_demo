@@ -27,7 +27,7 @@ export interface PurchaseRequest {
     status: NodeStatus
 }
 
-// 寻源事件详情
+// 寻源详情
 export interface SourcingEvent {
     id: string
     eventNumber: string
