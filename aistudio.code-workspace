@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../aistudio"
+		},
+		{
+			"name": "flow_demo",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
